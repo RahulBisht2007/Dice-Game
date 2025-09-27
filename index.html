@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Ludo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Game setup screen -->
+        <div id="setup-screen" class="screen active">
+            <h1>Modern Ludo</h1>
+            <div class="player-selection">
+                <label for="num-players">Number of Players:</label>
+                <select id="num-players">
+                    <option value="2">2 Players</option>
+                    <option value="3">3 Players</option>
+                    <option value="4">4 Players</option>
+                </select>
+            </div>
+            <div class="color-selection">
+                <p>Choose Colors:</p>
+                <div id="player-color-options">
+                    <!-- Player color pickers will be dynamically added here by JavaScript -->
+                </div>
+            </div>
+            <button id="start-game-btn">Start Game</button>
+        </div>
+
+        <!-- Game board screen -->
+        <div id="game-screen" class="screen">
+            <div id="ludo-board">
+                <!-- Ludo board will be dynamically generated here -->
+            </div>
+            <div id="game-controls">
+                <button id="roll-dice-btn">Roll Dice</button>
+                <div id="dice-display"></div>
+                <div id="current-player-indicator"></div>
+                <div id="game-messages"></div>
+            </div>
+        </div>
+
+        <!-- Game over screen -->
+        <div id="game-over-screen" class="screen">
+            <h2>Game Over!</h2>
+            <p id="winner-message"></p>
+            <button id="restart-game-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+    <script src="js/board.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/piece.js"></script>
+    <script src="js/ui.js"></script>
+</body>
+</html>
